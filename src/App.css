@@ -1,0 +1,7 @@
+.doctor-list {
+  display: flex;
+  gap: 20px;        /* space between cards */
+  justify-content: center; /* center cards horizontally */
+  margin: 20px 0;
+  flex-wrap: wrap;  /* makes them wrap if screen is small */
+}
