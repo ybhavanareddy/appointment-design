@@ -1,12 +1,27 @@
-# React + Vite
+# Doctor Profile App 👨‍⚕️
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple React-based doctor profile and appointment booking system.  
+This project displays a doctor's information, specialties, experience, reviews, and allows patients to book appointments with session type, date, and time selection.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
+- Doctor profile with name, title, followers, following, and posts
+- Detailed "About Me" section
+- Specialties & concerns display
+- Work experience timeline
+- Patient reviews section
+- Appointment booking system with:
+  - Mode selection (In-Clinic, Video, Chat)
+  - Date selection
+  - Morning & Evening slots
+  - Appointment fee display
+- Interactive UI with **React Hooks**
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Tech Stack
+- **React** (Functional Components + Hooks)
+- **CSS** for styling
+
+
